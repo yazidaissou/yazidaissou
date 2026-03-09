@@ -1,6 +1,6 @@
 # ¡Hola! Soy Yazid 👋
 
-**Estudiante de Ingenieria Informatica
+**Estudiante de Ingenieria Informatica**
 
 ¡Bienvenido/a a mi perfil de GitHub! Soy un/a estudiante de 4º curso buscando mis primeras prácticas profesionales. Me apasiona resolver problemas, entender cómo funciona el software a bajo nivel y construir soluciones eficientes. Cuando no estoy con proyectos de la universidad, me dedico a formarme por mi cuenta en tecnologías de despliegue y seguridad.
 
