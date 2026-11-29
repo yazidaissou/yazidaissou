@@ -1,34 +1,36 @@
-# ¡Hola! Soy Yazid 👋
+<p align="right">
+  🇬🇧 <b>English</b> | <a href="README.es.md">🇪🇸 Español</a>
+</p>
 
-**Estudiante de Ingenieria Informatica**
+# Hi there, I'm Yazid Aissou 👋
 
-¡Bienvenido/a a mi perfil de GitHub! Soy un/a estudiante de 4º curso buscando mis primeras prácticas profesionales. Me apasiona resolver problemas, entender cómo funciona el software a bajo nivel y construir soluciones eficientes. Cuando no estoy con proyectos de la universidad, me dedico a formarme por mi cuenta en tecnologías de despliegue y seguridad.
+**Final-Year Computer Engineering Student | Data Engineering Intern (GCP, BigQuery, Airflow) | Applied AI**
 
-### 👨‍💻 Sobre mí
+Welcome to my GitHub profile! I am a final-year Computer Engineering student at **Universidad de La Rioja** (expected graduation: May 2027), currently specializing in **Data Engineering, Cloud Architecture, and Applied AI**. I focus on building scalable data pipelines, automating workflows, and solving real-world engineering problems.
 
-- 🎓 Estudiante de último curso de Ingenieria **Informatica**.
-- 🚀 Buscando activamente **prácticas de empresa** para aplicar mis conocimientos en un entorno real.
-- 🌱 Actualmente especializándome de forma autodidacta en **Ciberseguridad**, **Docker** y flujos de trabajo avanzados con **Git**.
-- 💡 Me encanta explorar el ecosistema Cloud y entender la gestión eficiente del código (control de versiones, resolución de conflictos, etc.).
-- ⚡ **Fun fact:** Me reto a mí mismo/a a mejorar cada día, ya sea dominando un comando nuevo de Git.
+### 👨‍💻 About Me
 
-### 🛠️ Tecnologías y Herramientas
+- 💼 Currently working as a **Data Engineering Intern at Hiberus** (Data & AI department), maintaining and evolving production pipelines on **Google Cloud Platform (GCP)** under a **Medallion Architecture (Bronze, Silver, Gold)**.
+- 🤖 Developing my **Final Degree Project (TFG)**: an AI-powered conversational assistant for technical support, incident troubleshooting, and documentation synthesis.
+- 🎯 Actively preparing for the **Google Cloud Professional Data Engineer** certification.
+- 🌍 Multilingual engineer: **Spanish** (Native), **Arabic** (Native), **English** (C1 – British Council), and **French** (Fluent).
+- 🚀 Open to **2027 Graduate Programs** and **Junior Data Engineering / AI** roles (open to international relocation).
 
-*Aquí puedes listar lo que usas. Te dejo ejemplos, borra o añade según necesites:*
+### 🛠️ Tech Stack & Tools
 
-- **Lenguajes:** [Java, Python, C++, etc.]
-- **Control de Versiones:** Git, GitHub (branching, rebase, cherry-pick)
-- **Infraestructura y Despliegue:** Docker, fundamentos de Cloud Computing
-- **Otros:** [Sistemas Operativos como Linux, bases de datos, etc.]
+- **Cloud & Data Engineering:** Google Cloud Platform (GCP), BigQuery, Dataform, Cloud Storage, Apache Airflow, Medallion Architecture, ETL/ELT Pipelines.
+- **Programming Languages:** SQL, Python, Java, JavaScript, C++, C#.
+- **Databases & Automation:** MySQL, PostgreSQL, Oracle SQL, n8n, Spring Boot.
+- **Version Control & OS:** Git, GitHub, Linux.
 
-### 📈 Mis Estadísticas en GitHub
+### 📈 GitHub Stats
 
-![Estadísticas de [Tu Usuario]](https://github-readme-stats.vercel.app/api?username=TU_USUARIO_DE_GITHUB&show_icons=true&theme=radium)
+![Yazid's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO_DE_GITHUB&show_icons=true&theme=radium)
 
-### 📫 Cómo contactarme
+### 📫 Let's Connect
 
-- 💼 **LinkedIn:** Yazid Aissou
-- ✉️ **Email:** yazidaiassouwork @gmail.com
+- 💼 **LinkedIn:** [Yazid Aissou](https://www.linkedin.com/in/yazid-aissou-boussad)
+- ✉️ **Email:** yazidaissouwork@gmail.com
 
 ---
-⭐️ *¡Gracias por pasarte por mi perfil! Siéntete libre de explorar mis repositorios.*
+⭐️ *Thanks for visiting my profile! Feel free to explore my repositories or reach out.*
